@@ -1,0 +1,22 @@
+# Dependencies (re-installable via package.json)
+node_modules/
+
+# Local QA artefacts
+temporary screenshots/
+scratch_preview/
+
+# Tooling / agent scaffolding (not part of the website)
+.claude/
+plugins/
+CLAUDE.md
+
+# Original source footage (frames are committed instead)
+docs/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.log
+
+# Stray screenshots dropped in project root
+Screenshot*.png

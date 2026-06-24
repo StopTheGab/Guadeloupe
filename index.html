@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Découvrir la Guadeloupe — Le tourisme, une chance et un défi</title>
+<meta name="description" content="Un voyage aérien au-dessus de la Guadeloupe : le tourisme, entre chance économique et défi pour l'île papillon.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div id="loader">
+  <div class="loader-inner">
+    <span class="loader-brand">Découvrir<br>la Guadeloupe</span>
+    <div class="loader-bar-track"><div id="loader-bar"></div></div>
+    <span id="loader-percent">0%</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <nav>
+    <span class="logo">DG<span class="logo-dot">.</span></span>
+    <span class="header-tag">Île papillon · Caraïbes</span>
+  </nav>
+</header>
+
+<section class="hero-standalone" id="hero">
+  <span class="section-label hero-label">Département français d'outre-mer · Caraïbes</span>
+  <h1 class="hero-heading" id="hero-heading">Découvrir la Guadeloupe</h1>
+  <p class="hero-tagline">Le tourisme, une chance et un défi pour l'île papillon.</p>
+  <div class="scroll-indicator">
+    <span>Faites défiler</span>
+    <svg width="14" height="22" viewBox="0 0 14 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M7 1V20M7 20L1 14M7 20L13 14" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+</section>
+
+<div class="canvas-wrap" id="canvas-wrap">
+  <canvas id="canvas"></canvas>
+</div>
+
+<div id="dark-overlay"></div>
+
+<div class="marquee-wrap">
+  <div class="marquee-track">
+    <span class="marquee-text">Guadeloupe&nbsp;&middot;&nbsp;Tourisme&nbsp;durable&nbsp;&middot;&nbsp;Guadeloupe&nbsp;&middot;&nbsp;Tourisme&nbsp;durable&nbsp;&middot;&nbsp;</span>
+    <span class="marquee-text" aria-hidden="true">Guadeloupe&nbsp;&middot;&nbsp;Tourisme&nbsp;durable&nbsp;&middot;&nbsp;Guadeloupe&nbsp;&middot;&nbsp;Tourisme&nbsp;durable&nbsp;&middot;&nbsp;</span>
+  </div>
+</div>
+
+<main id="scroll-container">
+
+  <section class="scroll-section section-content align-left"
+           data-enter="7" data-leave="15" data-animation="slide-left">
+    <div class="section-inner">
+      <span class="section-label">01 / Une économie portée par le tourisme</span>
+      <h2 class="section-heading">Le moteur de l'île</h2>
+      <p class="section-body">Le tourisme est l'un des secteurs les plus importants de la Guadeloupe. Chaque année, des centaines de milliers de visiteurs logent dans les hôtels, mangent au restaurant et achètent des produits locaux. Grâce à eux, beaucoup d'habitants ont un emploi.</p>
+    </div>
+  </section>
+
+  <section class="scroll-section section-content align-right"
+           data-enter="24" data-leave="32" data-animation="slide-right">
+    <div class="section-inner">
+      <span class="section-label">02 / Culture &amp; identité</span>
+      <h2 class="section-heading">Cuisine créole, gwoka, traditions</h2>
+      <p class="section-body">Le tourisme fait connaître la culture de l'île : la cuisine créole, la musique gwoka, les traditions. Quand un voyageur repart heureux, il devient un véritable ambassadeur de la Guadeloupe.</p>
+    </div>
+  </section>
+
+  <section class="scroll-section section-stats"
+           data-enter="41" data-leave="51" data-animation="stagger-up">
+    <div class="stats-grid">
+      <div class="stat">
+        <span class="stat-number" data-value="1200000" data-decimals="0">0</span><span class="stat-suffix">+</span>
+        <span class="stat-label">Visiteurs par an (2023)</span>
+      </div>
+      <div class="stat">
+        <span class="stat-number" data-value="60" data-decimals="0">0</span><span class="stat-suffix">%</span>
+        <span class="stat-label">Touristes venus de France hexagonale</span>
+      </div>
+      <div class="stat">
+        <span class="stat-number" data-value="250" data-decimals="0">0</span><span class="stat-suffix"></span>
+        <span class="stat-label">Hôtels sur l'archipel (2023)</span>
+      </div>
+      <div class="stat">
+        <span class="stat-number" data-value="1" data-decimals="0">0</span><span class="stat-suffix">re</span>
+        <span class="stat-label">Destination de l'outre-mer français</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="scroll-section section-content align-left"
+           data-enter="60" data-leave="68" data-animation="clip-reveal">
+    <div class="section-inner">
+      <span class="section-label">03 / Le revers de la médaille</span>
+      <h2 class="section-heading">Trop de monde, une nature fragile</h2>
+      <p class="section-body">En haute saison, les plages et les sites naturels sont envahis. Les déchets et la pollution menacent la forêt tropicale, la Soufrière, les mangroves et les récifs de corail — exactement ce que les visiteurs viennent admirer.</p>
+    </div>
+  </section>
+
+  <section class="scroll-section section-content align-right"
+           data-enter="77" data-leave="84" data-animation="fade-up">
+    <div class="section-inner">
+      <span class="section-label">04 / Un équilibre fragile</span>
+      <h2 class="section-heading">Des prix qui montent, une île qui dépend</h2>
+      <p class="section-body">À cause du tourisme, les prix augmentent : logement, terrains, nourriture. Une partie des bénéfices part vers de grandes entreprises extérieures. Et quand une île dépend trop du tourisme, elle devient fragile : pendant le Covid, les avions se sont arrêtés et beaucoup de gens ont perdu leur travail du jour au lendemain.</p>
+    </div>
+  </section>
+
+  <section class="scroll-section section-content align-left"
+           data-enter="90" data-leave="96" data-animation="scale-up">
+    <div class="section-inner">
+      <span class="section-label">05 / La solution</span>
+      <h2 class="section-heading">Vers un tourisme durable</h2>
+      <p class="section-body">Respecter la nature et la culture, ne pas laisser de déchets, consommer dans les petits commerces, écouter les habitants — et répartir le tourisme sur toute l'île, pas seulement quelques sites célèbres, pour que plus de familles en profitent.</p>
+    </div>
+  </section>
+
+  <section class="scroll-section section-cta align-right"
+           data-enter="96" data-leave="100" data-animation="rotate-in" data-persist="true">
+    <div class="section-inner">
+      <span class="section-label">06 / Voyageons avec respect</span>
+      <h2 class="section-heading">La Guadeloupe n'est pas qu'une carte postale</h2>
+      <p class="section-body">C'est un lieu de vie, avec des gens, une histoire et une identité. Venez nous rendre visite&hellip; avec respect. Mèsi anpil.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-credits">
+  <h3>Crédits &amp; mentions</h3>
+  <p>Projet scolaire — usage éducatif, non commercial. / Schulprojekt.</p>
+  <p>Auteur&nbsp;: Gabriel Anter — <a href="mailto:Gabriel.anter123@outlook.com">Gabriel.anter123@outlook.com</a></p>
+  <p>Vidéo&nbsp;: prise de vue originale par Gabriel Anter (drone) — © Gabriel Anter. Les images de cette page sont des extraits (frames) de cette vidéo.</p>
+  <p>Polices&nbsp;: Fraunces &amp; Inter — licence SIL Open Font License — auto-hébergées.</p>
+  <p>Aucune donnée personnelle n'est collectée. Pas de cookies, pas de suivi.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
